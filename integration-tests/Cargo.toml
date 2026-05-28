@@ -23,7 +23,7 @@ cargo-near-build = { version = "0.6.0", path = "../cargo-near-build", features =
 ] }
 color-eyre = "0.6"
 function_name = "0.3"
-git2 = "0.19"
+git2 = "0.21"
 minifier = "0.3"
 prettyplease = "0.2"
 schemars = "0.8"
